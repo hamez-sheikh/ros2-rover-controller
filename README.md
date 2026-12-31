@@ -5,8 +5,7 @@ rover drives forward, "sees" an obstacle with a simulated range sensor, and
 turns to avoid it. It also stops itself if the sensor stops sending data. The
 whole thing runs in the terminal, no graphics needed.
 
-I built this while teaching myself ROS 2 and Python so I could apply to
-McMaster's technical robotics teams. I already had some hands-on Arduino
+I built this while teaching myself ROS 2 and Python. I already had some hands-on Arduino
 robotics experience (an obstacle-avoiding robot, a line follower, and a small
 recycling-conveyor prototype), and I wanted to take the same idea I used
 there (sense, decide, act) and rebuild it properly in ROS 2.
